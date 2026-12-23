@@ -1,7 +1,8 @@
 """Phone at 1%: the funniest excuse, delivered before it dies."""
 import os
 
-LINE = (  # under the 140-char cap"My phone is at 1%, which is exactly the battery it needs to send "
+# under the 140-char cap
+LINE = ("My phone is at 1%, which is exactly the battery it needs to send "
         "one dramatic goodbye text and then become a very expensive coaster.")
 
 def main():
